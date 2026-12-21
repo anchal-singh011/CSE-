@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: white;
+}
+
+.container {
+    width: 95%;
+    height: 230px;
+    border: 3px solid gray;
+    margin: 30px auto;
+    padding: 10px;
+}
+
+h2 {
+    text-align: center;
+    background-color: lightgray;
+    padding: 15px;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+h2 span {
+    color: red;
+}
+
+nav {
+    margin-bottom: 12px;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px;
+    margin-right: 5px;
+    color: darkslategray;
+}
+
+.menu1 a {
+    background-color: lightblue;
+}
+
+.menu2 a {
+    background-color: lightgreen;
+}
